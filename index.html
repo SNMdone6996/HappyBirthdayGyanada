@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Happy Birthday</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,wght@0,400;0,600;1,500;1,600&family=Caveat:wght@600;700&family=Outfit:wght@300;400;500;600&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+  <div class="stars-bg">
+    <span></span><span></span><span></span><span></span><span></span>
+    <span></span><span></span><span></span><span></span><span></span>
+    <span></span><span></span><span></span><span></span><span></span>
+    <span></span><span></span><span></span><span></span><span></span>
+  </div>
+
+  <div class="shooting-stars">
+    <i></i>
+    <i></i>
+    <i></i>
+  </div>
+
+  <header class="hero">
+    <div class="panel">
+      <div class="eyebrow">Wish You a Very</div>
+      <h1>Happy Birthday, <em id="heroName">GYANADA</em></h1>
+      <p id="heroSub">Scroll down — this one unfolds slowly.</p>
+      <div class="scroll-hint">↓ scroll ↓</div>
+    </div>
+  </header>
+
+ <section id="realistic-tom-section">
+  <div class="panel realistic-panel">
+    <div class="eyebrow">first, a message</div>
+    <h2>Someone wants to wish you</h2>
+    <p>Tap the button and listen carefully.</p>
+
+    <div class="realistic-cat-stage">
+      <div class="cat-card">
+        <img src="good-talking-tom.gif" alt="Birthday cat" class="real-cat-img">
+
+        <!-- <div class="face-frame"> -->
+          <!-- <img src="ezgif.com-speed.gif" alt="My photo"> -->
+        <!-- </div> -->
+      <!-- </div> -->
+    <!-- </div> -->
+
+    <button class="play-voice-btn" id="playVoiceBtn">
+      Play birthday wish 🐱
+    </button>
+
+    <audio id="birthdayVoice" src="cat.mp3"></audio>
+
+    <div class="voice-caption" id="voiceCaption">
+      Waiting for the birthday wish...
+    </div>
+  </div>
+</section>
+
+  <section id="chapter-constellation">
+    <div class="sky" id="sky"></div>
+
+    <svg class="heart-svg" viewBox="0 0 100 100" preserveAspectRatio="none">
+      <path class="heart-line" id="heartLine" d=""></path>
+    </svg>
+
+    <div class="panel chapter-panel">
+      <div class="eyebrow">chapter one</div>
+      <h2>A Constellation of Reasons</h2>
+      <p>Every star up there is hiding something. Tap all 8 glowing stars.</p>
+      <div class="star-counter" id="starCounter">0 of 8 stars lit</div>
+      <div class="complete-text" id="constellationDone">You found them all. Look what they became.</div>
+    </div>
+  </section>
+
+  <section id="chapter-gift">
+    <div class="panel chapter-panel">
+      <div class="eyebrow">chapter two</div>
+      <h2>The Gift That Won't Stop Opening</h2>
+      <p id="giftHint">Tap the box.</p>
+
+      <div class="gift-scene">
+        <div class="gift-box" id="giftBox">
+          <div class="bow"></div>
+          <div class="box-lid"></div>
+          <div class="box-body"></div>
+        </div>
+      </div>
+
+      <div class="message-card" id="giftMessage"></div>
+
+      <div class="layer-dots" id="layerDots">
+        <span></span>
+        <span></span>
+        <span></span>
+      </div>
+    </div>
+  </section>
+
+  <section id="chapter-cake">
+    <div class="panel chapter-panel">
+      <div class="eyebrow">chapter three</div>
+      <h2>Blow Out the Candles</h2>
+      <p>Make a wish. Then hold the button and blow.</p>
+
+      <div class="cake-scene">
+        <div class="cake" id="cake">
+          <div class="candles" id="candles"></div>
+          <div class="tier tier-top"><div class="drip"></div></div>
+          <div class="tier tier-bottom"></div>
+        </div>
+      </div>
+
+      <div class="blow-area">
+        <button class="blow-btn" id="blowBtn">Hold to blow 🎂</button>
+        <div class="progress-bar">
+          <div class="progress-fill" id="progressFill"></div>
+        </div>
+      </div>
+
+      <div class="wish-card" id="wishCard"></div>
+    </div>
+  </section>
+
+  <section id="finale">
+    <div class="panel">
+      <div class="eyebrow">for you</div>
+      <h2>Happy Birthday</h2>
+      <div class="finale-name" id="finaleName">GYANADA</div>
+      <p class="finale-msg" id="finaleMsg"></p>
+      <div class="maan-jao-box">
+  <img src="ezgif.com-gif-maker.gif" alt="Please maan jao" class="maan-jao-gif">
+  <div class="maan-jao-text">At least ab to maan jaao na, please 🥺</div>
+</div>
+
+<button class="replay-btn" id="replayBtn">Watch it again</button>
+      <!-- <button class="replay-btn" id="replayBtn">Watch it again</button> -->
+      <div class="signature" id="signature">— Your Name</div>
+    </div>
+  </section>
+
+  <script src="script.js"></script>
+</body>
+</html>
